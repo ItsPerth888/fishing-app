@@ -1,4 +1,4 @@
-resume: already done 3269
+resume: already done 3271
 fish order Perciformes | class: - | 49691
 fish order Cypriniformes | class: - | 15527
 fish order Siluriformes | class: - | 5927
@@ -102,11 +102,8 @@ GBIF taxon 890 offset 0 -> 0
 GBIF species total: 3273
 species with names: 3273
 mode: normal workers 8
-todo thbif: 5
+todo thbif: 2
 error kinds: {'HTTPError404': 2}
-thbif: {'ok': 3, 'err': 2, 'named': 3} finished
-sample ('Himantura leoparda', ['กระเบนลายเสือดาว', 'กระเบนลายเสือ', 'ปลากระเบนลายเสือดาว'], [])
-sample ('Carcharhinus macloti', ['ฉลามจมูกแข็ง', 'ฉลามจมูกแหลม', 'ฉลามหัวแหลม', 'ฉลามหนูจมูกยาว', 'ปลาฉลามจมูกแข็ง', 'ปลาฉลามจมูกแหลม', 'ปลาฉลามหัวแหลม'], [])
-sample ('Urogymnus granulatus', ['กระเบนจุดขาว', 'กระเบนปากแม่น้ำ', 'กระเบนหางขาว', 'ปลากระเบนจุดขาว', 'ปลากระเบนปากแม่น้ำ'], [])
-no Thai name -> wikidata: 1669
-with Thai name: 1602 of 3273 | done 3271 | INCOMPLETE (next run continues) | time 247s
+thbif: {'ok': 0, 'err': 2, 'named': 0} finished
+no Thai name -> wikidata: 1671
+with Thai name: 1603 of 3273 | done 3273 | complete | time 194s
